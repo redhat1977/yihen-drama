@@ -101,7 +101,6 @@ public class EpisodePersistFacade {
     @Async("episodeExecutor") // 你已有线程池的话配置成 Spring Async Executor
     @Transactional(rollbackFor = Exception.class)
     public void updateEpisodeSceneAsync(Scene scene) throws Exception {
-
         Scene scene_ = saveGeneratedSceneImagesToMinio(scene.getThumbnail(), scene);
         sceneService.updateById(scene_);
 

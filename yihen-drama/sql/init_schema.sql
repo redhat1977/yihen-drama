@@ -44,6 +44,7 @@ CREATE TABLE IF NOT EXISTS `episode` (
   `chapter_number` int NOT NULL COMMENT '章节序号',
   `name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '章节名称',
   `content` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '原始小说内容',
+  `abstraction` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '内容摘要',
   `status` tinyint DEFAULT '0' COMMENT '状态: 0-待开始 1-处理中 2-已完成',
   `progress` int DEFAULT '0' COMMENT '处理进度百分比',
   `current_step` int DEFAULT '0' COMMENT '当前步骤: 0-输入内容 1-提取信息 2-生成图片 4-固定角色 5-生成分镜 6-生成视频 7-合成完成',
